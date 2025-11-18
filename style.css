@@ -37,3 +37,20 @@ button:hover {
     max-width: 400px;
     box-shadow: 0 0 5px rgba(0,0,0,0.1);
 }
+.category-tag {
+    display: inline-block;
+    background: #eef3ff;
+    color: #0033aa;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 15px;
+    font-size: 14px;
+    border: 1px solid #bcd0ff;
+}
+.categories-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+}
+
